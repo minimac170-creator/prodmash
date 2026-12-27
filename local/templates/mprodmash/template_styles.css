@@ -1,0 +1,38 @@
+.equipment__img img
+{
+    max-height: 200px;
+}
+
+
+
+.equipment__box .btn
+{
+    position: relative;
+    z-index: 20;
+}
+
+.contact__office-uz:before{
+        background-image: url("sprites_new.png");
+    background-repeat: no-repeat;
+    background-position: 0px -22px;
+}
+.contact__office-tr:before
+{
+    background-image: url("sprites_new.png");
+    background-repeat: no-repeat;
+    background-position: -61px 0px;
+}
+
+.myvideo {
+position:relative;
+padding: 0 0 56.25% 0;
+height:0;
+overflow:hidden;
+}
+.myvideo iframe,.myvideo object,.myvideo embed {
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+}
