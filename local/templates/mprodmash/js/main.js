@@ -1,19 +1,7 @@
-function showPage() {
-	setTimeout(function () {
-		document.body.classList.remove('js-loading');
-		setTimeout(function () {
-			$(".loader").fadeOut(600);
-		}, 800);
-	});
-
-}
-
-window.addEventListener("load", showPage, false);
-
 $(document).ready(function () {
 	"use strict";
 
-	document.body.classList.add('js-loading');
+	
 
 	// Ruffles
 	var ww = $(window).outerWidth();
