@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Линии розлива напитков от производителя | МелитопольПродмаш</title>
+<link rel="icon" href="/prodmash/local/templates/mprodmash/img/favicon/favicon.png">
+<link rel="preload" href="../a/geologica-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Geologica;src:url(../a/geologica-cyrillic.woff2);font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}@font-face{font-family:Geologica;src:url(../a/geologica-latin.woff2);font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}*{box-sizing:border-box;margin:0}[hidden]{display:none!important}html{-webkit-text-size-adjust:100%}body{overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,canvas,video{display:block;max-width:100%}a{color:inherit}button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.sw{display:flex;gap:6px;justify-content:center;align-items:center;background:#0a0f1c;color:#fff;font:500 14px/1 system-ui,sans-serif;padding:8px;position:relative;z-index:60}
+.sw a{padding:9px 14px;border-radius:6px;text-decoration:none}.sw a[aria-current]{background:#fff;color:#0a0f1c}
+
+:root{--bg:#fff;--ink:#0b1838;--blue:#1b2ee6;--pale:#e4e9f3;--pad:clamp(20px,4.4vw,76px)}
+body{background:var(--bg);color:var(--ink);font:400 18px/1.55 Geologica,sans-serif}
+h1,h2,.big{font-weight:300;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
+h1{font-size:clamp(44px,7.6vw,136px)}h2{font-size:clamp(38px,5.6vw,100px)}
+header{position:sticky;top:0;z-index:40;height:0}header>div{display:flex;align-items:center;gap:30px;padding:20px var(--pad)}
+header>div{transition:background .3s}header.solid>div{background:#fffffff2;padding-top:14px;padding-bottom:14px}header.wh{color:#fff}header.wh img{filter:brightness(0) invert(1)}header img{height:26px;width:auto}nav{display:flex;gap:26px;margin-left:auto;font-size:16px}nav a{text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;border:0;border-radius:99px;padding:17px 30px;font-weight:500}.btn:hover{background:var(--ink)}
+.ln{text-underline-offset:7px;text-decoration-thickness:1px;font-weight:500}
+.asm{height:560vh}.asm .in{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.asm canvas{position:absolute;right:-7vw;bottom:0;width:86vw;height:auto;max-width:none;aspect-ratio:16/9;filter:brightness(1.025)}
+.cap{position:absolute;left:var(--pad);top:clamp(96px,14vh,150px);opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}.cap.on{opacity:1;visibility:visible}
+.cap.st{top:auto;bottom:15vh;width:min(27vw,420px)}.cap.st h2{font-size:clamp(34px,3.9vw,72px)}.cap.st p{margin-top:18px}
+.lead{max-width:30em;margin:22px 0 28px;font-size:20px}.act{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.bar{position:absolute;left:var(--pad);right:var(--pad);bottom:34px;height:2px;background:var(--pale)}.bar i{display:block;height:100%;background:var(--blue);transform-origin:0 0;transform:scaleX(0)}
+.belt{height:620vh;background:var(--blue);color:#fff}.belt .in{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.belt h2{position:absolute;left:var(--pad);top:clamp(84px,11vh,120px);max-width:12em;z-index:2;font-size:clamp(32px,4vw,74px)}
+.trk{position:absolute;left:0;top:0;height:100%;display:flex;will-change:transform}
+.stn{width:74vw;flex:none;height:100%;position:relative}
+.stn .pic{position:absolute;left:0;right:0;bottom:19vh;display:flex;justify-content:center}.stn img{max-height:52vh;width:auto;max-width:54vw;object-fit:contain}
+.stn .t{position:absolute;left:50%;transform:translateX(-50%);top:15vh;width:min(48vw,560px);padding-top:2vh}.stn h3{font-size:clamp(24px,2.4vw,42px);font-weight:400;letter-spacing:-.02em;line-height:1.1}.stn h3 a{text-decoration:none}.stn h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}.stn p{margin-top:8px;max-width:28em}
+.stn:first-child{width:44vw}.stn.end{width:52vw;display:flex;align-items:center}
+.rail{position:absolute;left:0;right:0;bottom:7.5vh;height:20px;background:repeating-linear-gradient(90deg,#fff 0 34px,transparent 34px 38px);will-change:background-position}
+.rail:after{content:"";position:absolute;left:0;right:0;top:27px;height:3px;background:#fff}
+.btl{position:absolute;left:50%;bottom:calc(7.5vh + 20px);height:27vh;width:auto;transform:translateX(-50%);overflow:visible;z-index:3}
+.btl g,.btl path,.btl rect{transition:opacity .4s,transform .6s cubic-bezier(.2,.8,.2,1)}
+.ask{overflow:clip;padding:clamp(80px,11vw,190px) var(--pad);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,38vw);gap:var(--pad);align-items:center}
+.say{font-size:clamp(30px,3.9vw,70px);line-height:1.36}.say select{appearance:none;-webkit-appearance:none;background:none;border:0;border-bottom:2px solid var(--blue);color:var(--blue);border-radius:0;font-weight:300;letter-spacing:inherit;padding:0 .1em;max-width:100%;cursor:pointer;line-height:1.2}
+.say output{color:var(--blue);font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;max-width:560px;accent-color:var(--blue);margin:34px 0;height:30px;display:block}
+.ask .pic{height:min(62vh,38vw);position:relative}.ask .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .45s,transform .6s}.ask .pic img:not(.on){opacity:0;transform:translateX(9%)}
+.ask small{display:block;margin-top:16px;font-size:15px}.ask .pic+*{}
+.turn{display:grid;grid-template-columns:minmax(0,52vw) minmax(0,1fr);gap:var(--pad);align-items:center;padding:0 var(--pad) clamp(70px,9vw,150px) 0}
+.turn canvas{filter:brightness(1.025);width:100%;height:auto;aspect-ratio:760/720;cursor:grab;touch-action:pan-y}.turn canvas:active{cursor:grabbing}.turn p{margin:20px 0 28px;max-width:28em}
+.srv{background:var(--pale);padding:clamp(70px,9vw,150px) var(--pad)}.srv .big{font-size:clamp(32px,4.6vw,84px);max-width:17em}.srv ul{list-style:none;padding:0;margin:clamp(40px,5vw,80px) 0;display:grid;grid-template-columns:repeat(3,1fr);gap:30px clamp(24px,4vw,70px)}.srv li{border-top:1px solid var(--ink);padding-top:16px}
+.prj figure{margin:0;position:sticky;top:0;height:100vh;overflow:hidden;background:#e9e4da}.prj img{width:100%;height:100%;object-fit:cover}.prj figcaption{position:absolute;left:0;bottom:0;background:var(--bg);padding:22px var(--pad);}.prj figcaption b{display:block;font-size:clamp(30px,4vw,68px);font-weight:300;letter-spacing:-.03em;line-height:1.1}
+.prj>h2{padding:clamp(70px,9vw,150px) var(--pad) 50px}
+.nw{padding:clamp(70px,9vw,150px) var(--pad);background:var(--bg);position:relative}.nw a{display:grid;grid-template-columns:9em 1fr 200px;gap:30px;align-items:center;border-top:1px solid #b9c3d8;padding:24px 0;text-decoration:none;font-size:clamp(20px,2.1vw,34px);line-height:1.25;font-weight:300}.nw h2{margin-bottom:50px}.nw time{font-size:16px;font-weight:400}.nw img{width:200px;height:120px;object-fit:cover}.nw a:hover{color:var(--blue)}
+footer{background:var(--ink);color:#fff;padding:clamp(70px,9vw,150px) var(--pad) 40px}footer h2{max-width:11em;margin-bottom:40px}.fc{display:flex;flex-wrap:wrap;gap:40px 110px;margin-top:clamp(60px,8vw,120px)}.fc h3{font-weight:500;font-size:18px;margin-bottom:8px}footer small{display:block;margin-top:60px;font-size:15px}
+.bar,.act{max-width:100%}@media(max-width:860px){.stn .t{max-width:84vw}header>div{padding:14px var(--pad)}header img{height:20px}nav a:not(:last-child){display:none}body{font-size:17px}
+.asm canvas{width:150vw;right:-25vw;bottom:9vh}.cap{right:var(--pad)}.cap.st{top:13vh;bottom:auto;width:auto}.lead{font-size:18px;margin:16px 0 20px}
+.stn{width:100vw}.stn:first-child{width:70vw}.stn.end{width:100vw}.stn .t{width:84vw;top:21vh}.stn img{max-width:88vw;max-height:36vh}.stn .pic{bottom:25vh}.btl{height:19vh}
+.ask,.turn{grid-template-columns:1fr}.ask .pic{height:70vw;order:-1}.turn{padding-left:0;padding-right:0}.turn>div{padding:0 var(--pad)}.srv ul{grid-template-columns:1fr}.prj figure{height:70vh;top:12vh}.nw a{grid-template-columns:1fr;gap:6px}.nw img{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<div class="sw"><a href="../sborka/" aria-current=page>А. Сборка</a><a href="../napitok/">Б. Напиток</a><a href="../ceh/">В. Ночной цех</a></div>
+<header><div><a href="./"><img src="../a/logo.webp" width="688" height="86" alt="Мелитополь Продмаш"></a><nav><a href="/prodmash/equipment/">Оборудование</a><a href="/prodmash/spares/">Запчасти</a><a href="/prodmash/news/">Новости</a><a href="/prodmash/articles/">Статьи</a><a href="#zapros">Контакты</a></nav></div></header>
+<main>
+<section class="asm"><div class="in"><canvas width="1600" height="900" role="img" aria-label="Триблок розлива собирается по деталям"></canvas>
+<div class="cap on"><h1>Линии розлива напитков</h1><p class="lead">Производим линии и отдельные машины от 500 до 12 000 бутылок в час. Прокрутите вниз, и триблок соберётся.</p><div class="act"><a class="btn" href="#zapros">Подобрать линию</a><a class="ln" href="/prodmash/equipment/">Все машины</a></div></div>
+<div class="cap st"><h2>Ополаскивает</h2><p>Захваты переворачивают бутылку и промывают её изнутри.</p></div>
+<div class="cap st"><h2>Наливает</h2><p>Карусель с клапанами наполняет бутылки на ходу.</p></div>
+<div class="cap st"><h2>Укупоривает</h2><p>Пробка встаёт на бутылку сразу после розлива.</p></div>
+<div class="cap st"><h2>Три операции в одной машине</h2><p><a class="btn" href="/prodmash/equipment/rozliv-pet/">Смотреть триблоки</a></p></div>
+<div class="bar"><i></i></div></div></section>
+<section class="belt"><div class="in"><div class="trk"><div class="stn"><h2>Один путь от заготовки до упаковки</h2></div><article class="stn"><div class="t"><h3><a href="/prodmash/equipment/vyduv-poluavtomat/">Выдув ПЭТ-бутылок</a></h3><p>Полуавтомат делает бутылку из заготовки. Подходит небольшим и средним производствам.</p></div><div class="pic"><img src="../a/vyduv.webp" alt="Выдув ПЭТ-бутылок" loading="lazy"></div></article><article class="stn"><div class="t"><h3><a href="/prodmash/equipment/vodopodgotovka/">Водоподготовка</a></h3><p>Очищает воду перед розливом.</p></div><div class="pic"><img src="../a/voda.webp" alt="Водоподготовка" loading="lazy"></div></article><article class="stn"><div class="t"><h3><a href="/prodmash/equipment/vspomogatelnoe-oborudovanie-4/">Сатуратор-миксер</a></h3><p>Насыщает напиток углекислотой.</p></div><div class="pic"><img src="../a/saturator.webp" alt="Сатуратор-миксер" loading="lazy"></div></article><article class="stn"><div class="t"><h3><a href="/prodmash/equipment/rozliv-pet/">Триблок</a></h3><p>Ополаскивает бутылку, наполняет и укупоривает.</p></div><div class="pic"><img src="../a/m_triblok.webp" alt="Триблок" loading="lazy"></div></article><article class="stn"><div class="t"><h3><a href="/prodmash/equipment/vspomogatelnoe-oborudovanie/">Этикетировочная машина</a></h3><p>Клеит этикетку, кольеретку и контрэтикетку.</p></div><div class="pic"><img src="../a/etiket.webp" alt="Этикетировочная машина" loading="lazy"></div></article><article class="stn"><div class="t"><h3><a href="/prodmash/equipment/vspomogatelnoe-oborudovanie-6/">Упаковщик ПЭТ 6000</a></h3><p>Собирает бутылки в групповую упаковку в термоусадочной плёнке.</p></div><div class="pic"><img src="../a/upak.webp" alt="Упаковщик ПЭТ 6000" loading="lazy"></div></article><div class="stn end"><a class="btn" style="background:#fff;color:var(--ink)" href="/prodmash/equipment/">Все машины линии</a></div></div>
+<div class="rail"></div>
+<svg class="btl" viewBox="0 0 80 200" aria-hidden="true"><defs><clipPath id="c"><path d="M30 18h20v22c0 14 18 20 18 40v106q0 12-12 12H24q-12 0-12-12V80c0-20 18-26 18-40z"/></clipPath><g id="fb"><path d="M30 18h20v22c0 14 18 20 18 40v106q0 12-12 12H24q-12 0-12-12V80c0-20 18-26 18-40z" fill="#ffb000" stroke="#fff" stroke-width="3"/><rect x="27" y="4" width="26" height="16" rx="3" fill="#ff4b2b"/><rect x="11" y="96" width="58" height="52" fill="#fff"/><path d="M22 112h36M22 124h24" stroke="#1b2ee6" stroke-width="5"/></g></defs>
+<g class="s0"><path d="M31 120h18v62q0 14-9 14t-9-14z" fill="#fff" fill-opacity=".35" stroke="#fff" stroke-width="3"/><path d="M26 118h28" stroke="#fff" stroke-width="5"/></g>
+<g class="s1"><path d="M30 18h20v22c0 14 18 20 18 40v106q0 12-12 12H24q-12 0-12-12V80c0-20 18-26 18-40z" fill="#fff" fill-opacity=".18" stroke="#fff" stroke-width="3"/></g>
+<g clip-path="url(#c)"><rect class="liq" x="0" y="52" width="80" height="150" fill="#ffb000"/></g>
+<rect class="cp" x="27" y="4" width="26" height="16" rx="3" fill="#ff4b2b"/><g class="lb"><rect x="11" y="96" width="58" height="52" fill="#fff"/><path d="M22 112h36M22 124h24" stroke="#1b2ee6" stroke-width="5"/></g>
+<g class="pk"><g transform="translate(-54 0)"><use href="#fb"/></g><g transform="translate(54 0)"><use href="#fb"/></g><path d="M-62 196V60q0-14 14-14H128q14 0 14 14v136z" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/></g></svg></div></section>
+<section class="ask" id="zapros"><div><p class="say big">Хотим разливать <select id="q1" aria-label="Напиток"><option value="0">воду и лимонад</option><option value="1">вино и водку</option><option value="2">напитки</option><option value="3">пиво</option><option value="4">молоко</option><option value="5">воду 19 л</option><option value="6">лекарства</option></select> в <span style="white-space:nowrap"><select id="q2" aria-label="Тара"><option value="ПЭТ-бутылку">ПЭТ-бутылку</option><option value="стекло">стекло</option><option value="кеги">кеги</option><option value="бутыли 19 л">бутыли 19 л</option><option value="флаконы">флаконы</option><option value="банку">банку</option></select>,</span> <output id="q4">3000</output> <span id="q5">бутылок</span> в час.</p>
+<input type="range" id="q3" min="500" max="12000" step="500" value="3000" aria-label="Производительность, штук в час">
+<div class="act"><a class="btn" id="wa" target="_blank" rel="noopener" href="https://wa.me/420773316315">Отправить в WhatsApp</a><a class="ln" id="ml" href="mailto:info@enerveles.com">Отправить на почту</a></div><small>Откроется готовое сообщение. Вы проверите его и отправите сами.</small></div>
+<div><div class="pic"><img src="../a/gaz.webp" alt="Моноблок розлива и укупорки" loading="lazy" class=on><img src="../a/vodka.webp" alt="Триблок до 6000 бутылок в час" loading="lazy"><img src="../a/steklo.webp" alt="Розлив газированных напитков в стеклянную бутылку" loading="lazy"><img src="../a/keg.webp" alt="Мойка и наполнение кег от 15 до 50 л" loading="lazy"><img src="../a/moloko.webp" alt="Триблок для молока" loading="lazy"><img src="../a/l19.webp" alt="Автоматический розлив в бутыли 19 л" loading="lazy"><img src="../a/farma.webp" alt="Моноблок для фармацевтики" loading="lazy"></div><p style="margin-top:20px"><a class="ln" id="mk" href="/prodmash/equipment/monoblok-gazirovannye-napitki/">Моноблок розлива и укупорки</a></p></div></section>
+<section class="turn"><canvas width="720" height="682" role="img" aria-label="Сатуратор, вид со всех сторон"></canvas><div><h2>Поверните машину</h2><p>Это сатуратор-миксер. Он насыщает напиток углекислотой. Потяните машину мышкой или пальцем и осмотрите её со всех сторон.</p><a class="btn" href="/prodmash/equipment/vspomogatelnoe-oborudovanie-4/">О сатураторе</a></div></section>
+<section class="srv"><p class="big">Машина уже работает у вас? Починим её или переделаем под новую бутылку, пробку и этикетку.</p><ul><li>Пусконаладка и ввод в эксплуатацию, в том числе импортных машин</li><li>Запчасти: укупорочные головки, центраторы крышек, резинотехнические изделия</li><li>Ремонт и обслуживание по гарантии и после неё</li></ul><a class="btn" href="/prodmash/spares/">Запчасти и сервис</a></section>
+<section class="prj"><h2>Проекты линий</h2><figure><img src="../a/pr_shah.webp" alt="Проект линии розлива, Шахрисабз" loading="lazy"><figcaption><b>Шахрисабз</b>Розлив в стекло</figcaption></figure><figure><img src="../a/pr_dnepr.webp" alt="Проект линии розлива, Днепр" loading="lazy"><figcaption><b>Днепр</b>Линия в готовом помещении</figcaption></figure><figure><img src="../a/pr_zakarp.webp" alt="Проект линии розлива, Закарпатье" loading="lazy"><figcaption><b>Закарпатье</b>Компактная линия в цехе</figcaption></figure></section>
+<section class="nw"><h2>Новости</h2><a href="/prodmash/news/otkrytie-proizvodstva/"><time>01.02.2026</time><span>Открытие производства в Чехии</span><img src="/prodmash/upload/resize_cache/iblock/120/360_240_2/1204ae0c1fecc69fd6c65019b409bf1e.webp" alt="" loading="lazy" width="360" height="240"></a><a href="/prodmash/news/zapusk-vysokoproizvoditelnoy-liniyu-rozliva-kombuchi/"><time>26.09.2025</time><span>Запустили линию розлива комбучи: 6000 банок в час</span><img src="/prodmash/upload/resize_cache/iblock/343/360_240_2/3432e526b3cdd02eb6d9a1a934aab626.webp" alt="" loading="lazy" width="360" height="240"></a><a href="/prodmash/news/novyy-vid-deyatelnosti/"><time>02.06.2024</time><span>Демонтаж и перевозка оборудования розлива в Европе</span><img src="/prodmash/upload/resize_cache/iblock/1ce/360_240_2/1ce8220f8f12570ed5615334ef8a3da6.webp" alt="" loading="lazy" width="360" height="240"></a></section>
+</main><footer><h2>Позвоните или напишите</h2><a class="btn" href="https://wa.me/420773316315" target="_blank" rel="noopener">Написать в WhatsApp</a><div class="fc"><div><h3>Чехия</h3><p>EnerVeles s.r.o., Прага<br><a href="tel:+420773316315">+420 773 316 315</a><br><a href="mailto:info@enerveles.com">info@enerveles.com</a></p></div><div><h3>Украина</h3><p>ООО «Мелитопольпродмаш Украина», Киев<br><a href="tel:+380999060702">+38 (099) 906-07-02</a><br><a href="mailto:zakaz@prodmash.com">zakaz@prodmash.com</a></p></div></div><small>2026 © МелитопольПродмаш</small></footer>
+<script>
+var RM=matchMedia('(prefers-reduced-motion:reduce)').matches,$=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+function cl(x,a,b){return Math.max(a,Math.min(b,x))}
+// доля прокрутки внутри «приклеенного» блока, 0..1
+function pg(e){var r=e.getBoundingClientRect();return cl(-r.top/(r.height-innerHeight),0,1)}
+
+var small=innerWidth<861,N=small?49:99,dir=small?'fs':'fb',pad=small?2:3;
+function seq(cv,n,url,first){var c=cv.getContext('2d'),im=[],cur=-1,want=0;
+ function draw(i){want=i;var k=i,d=0;while(d<n){if(im[i-d]&&im[i-d].ok){k=i-d;break}if(im[i+d]&&im[i+d].ok){k=i+d;break}d++}if(d>=n||k==cur)return;cur=k;c.drawImage(im[k],0,0,cv.width,cv.height)}
+ function get(i,cb){if(im[i])return cb&&cb();var m=im[i]=new Image();m.onload=function(){m.ok=1;if(Math.abs(i-want)<=Math.abs(cur-want)||cur<0)draw(want);cb&&cb()};m.onerror=function(){cb&&cb()};m.src=url(i)}
+ function all(){var q=[],s=[8,4,2,1];s.forEach(function(st){for(var i=0;i<n;i+=st)q.push(i)});var k=0;function nx(){if(k<q.length)get(q[k++],nx)}for(var j=0;j<6;j++)nx()}
+ get(first||0);return{draw:draw,all:all}}
+var P3=function(i){return ('00'+(i+1)).slice(-3)};
+var asm=$('.asm'),S=seq($('.asm canvas'),N,function(i){return '../a/'+dir+'/'+P3(i)+'.webp'},RM?N-1:0),caps=$$('.cap'),bar=$('.bar i');
+if(document.readyState=='complete')S.all();else addEventListener('load',S.all);
+var hd=$('header'),bt=$('.belt'),trk=$('.trk'),rail=$('.rail'),stn=$$('.stn'),B={s0:$('.s0'),s1:$('.s1'),lq:$('.liq'),cp:$('.cp'),lb:$('.lb'),pk:$('.pk')};
+function bottle(n){B.s0.style.opacity=n<1?1:0;B.s1.style.opacity=n<1?0:1;B.lq.style.transform=n<4?'translateY(150px)':'none';B.cp.style.opacity=n<4?0:1;B.cp.style.transform=n<4?'translateY(-40px)':'none';B.lb.style.opacity=n<5?0:1;B.pk.style.opacity=n<6?0:1}
+function tick(){var p=pg(asm),f=cl(p/.92,0,1);S.draw(Math.round((RM?1:f)*(N-1)));bar.style.transform='scaleX('+p+')';
+ var k=p<.1?0:p<.42?-1:p<.55?1:p<.68?2:p<.8?3:p<.88?-1:4;caps.forEach(function(c,i){c.classList.toggle('on',i==k)});
+ var b=pg(bt),w=trk.scrollWidth-innerWidth,x=-b*w;trk.style.transform='translate3d('+x+'px,0,0)';rail.style.backgroundPositionX=x+'px';
+ var q=asm.getBoundingClientRect(),z=bt.getBoundingClientRect();hd.classList.toggle('wh',z.top<40&&z.bottom>40);hd.classList.toggle('solid',z.bottom<=40);var mid=innerWidth/2-x,n=0;stn.slice(1,7).forEach(function(e,i){if(mid>e.offsetLeft+e.offsetWidth/2)n=i+1});bottle(n)}
+var t=0;addEventListener('scroll',function(){if(!t)t=requestAnimationFrame(function(){t=0;tick()})},{passive:true});addEventListener('resize',tick);tick();
+var L=[["/prodmash/equipment/monoblok-gazirovannye-napitki/", "Моноблок розлива и укупорки"], ["/prodmash/equipment/rozliv-alkogolya-triblok/", "Триблок до 6000 бутылок в час"], ["/prodmash/equipment/oborudovanie-rozliva/", "Розлив газированных напитков в стеклянную бутылку"], ["/prodmash/equipment/rozliv-keg/", "Мойка и наполнение кег от 15 до 50 л"], ["/prodmash/equipment/rozliv-moloka/", "Триблок для молока"], ["/prodmash/equipment/19l-avtomaticheskiy-rozliv/", "Автоматический розлив в бутыли 19 л"], ["/prodmash/equipment/monoblok-farmatsevtika/", "Моноблок для фармацевтики"]],T=["ПЭТ-бутылку","стекло","стекло","кеги","ПЭТ-бутылку","бутыли 19 л","флаконы"],W={"кеги":"кег","бутыли 19 л":"бутылей","флаконы":"флаконов","банку":"банок"},q1=$('#q1'),q2=$('#q2'),q3=$('#q3'),pics=$$('.ask .pic img');
+function ask(e){var i=+q1.value;if(e&&e.target==q1)q2.value=T[i];pics.forEach(function(m,j){m.classList.toggle('on',j==i)});$('#mk').href=L[i][0];$('#mk').textContent=L[i][1];
+ $('#q4').textContent=(+q3.value).toLocaleString('ru');$('#q5').textContent=W[q2.value]||'бутылок';
+ var s='Здравствуйте! '+$('.say').firstChild.textContent+q1.options[i].text+' в '+q2.value+', '+q3.value+' '+$('#q5').textContent+' в час.';
+ $('#wa').href='https://wa.me/420773316315?text='+encodeURIComponent(s);$('#ml').href='mailto:info@enerveles.com?subject='+encodeURIComponent('Запрос на линию розлива')+'&body='+encodeURIComponent(s)}
+[q1,q2,q3].forEach(function(e){e.addEventListener('input',ask)});ask();
+var tc=$('.turn canvas'),R=seq(tc,47,function(i){return '../a/fr/'+('0'+(i+1)).slice(-2)+'.webp'}),a=0,dn=null,tm;
+new IntersectionObserver(function(e,o){if(e[0].isIntersecting){o.disconnect();R.all();if(!RM)tm=setInterval(function(){a+=.5;R.draw(Math.round(a)%47)},60)}},{rootMargin:'200px'}).observe(tc);
+tc.addEventListener('pointerdown',function(e){clearInterval(tm);dn=[e.clientX,a];tc.setPointerCapture(e.pointerId)});tc.addEventListener('pointermove',function(e){if(dn){a=dn[1]+(e.clientX-dn[0])/tc.clientWidth*60;R.draw(((Math.round(a)%47)+47)%47)}});['pointerup','pointercancel'].forEach(function(x){tc.addEventListener(x,function(){dn=null})});
+
+</script></body></html>
