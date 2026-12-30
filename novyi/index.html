@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Пробный вид: Линии розлива напитков | МелитопольПродмаш</title>
+<title>Линии розлива напитков от производителя | МелитопольПродмаш</title>
 <link rel="icon" href="/prodmash/local/templates/mprodmash/img/favicon/favicon.png">
 <link rel="preload" href="a/russo-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -75,32 +75,57 @@ h2{font-size:clamp(28px,2.7vw,44px)}
 }
 @media(max-width:960px){.sw{top:auto;bottom:14px}}
 @media(max-width:480px){.tel{display:none}nav a{font-size:15px}}
-</style></head>
-<body data-v="1">
+
+[hidden]{display:none!important}
+.v1{display:block}
+.prod{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);gap:var(--pad);padding:clamp(52px,6vw,104px) var(--pad);align-items:center}
+.prod ul{list-style:none;padding:0;margin-top:28px}
+.prod li{border-top:2px solid var(--steel);padding:15px 0}
+.prod li a{font:400 clamp(20px,1.75vw,29px)/1.2 Russo,Onest,sans-serif;text-decoration:none}
+.prod li p{color:#41557a;font-size:16px;margin-top:3px}
+.prod li.on{border-color:var(--yel)}.prod li.on a{color:var(--blue)}.prod li a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.show{height:clamp(320px,38vw,620px)}.show img{width:100%;height:100%;object-fit:contain}
+.build{background:#fff;display:grid;grid-template-columns:minmax(0,58fr) minmax(0,42fr);align-items:center;border-top:2px solid var(--steel);border-bottom:2px solid var(--steel)}
+.build .vid{position:relative}.build video{width:100%;height:auto}.build .txt{padding:40px var(--pad) 40px 0}
+.build .txt p{margin-top:16px;max-width:32em}.build .again{right:auto;left:var(--pad)}
+.six{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,72px) clamp(20px,3vw,56px)}
+.more{margin-top:44px}.btn.b{background:var(--blue);color:#fff}.btn.b:hover{background:var(--ink)}
+.lines{background:var(--deep);color:#fff;padding:clamp(48px,6vw,96px) var(--pad)}
+.lg{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:auto auto;gap:18px;margin-top:34px}
+.lg figure{position:relative;margin:0;overflow:hidden;background:#fff}.lg figure:first-child{grid-row:span 2}
+.lg img{width:100%;height:100%;object-fit:cover;min-height:180px}
+.lg figcaption{position:absolute;left:0;bottom:0;background:var(--deep);padding:10px 18px 6px 0;font-weight:600}
+.news{padding:clamp(48px,6vw,96px) var(--pad)}.nr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin:34px 0 0}
+.nr a{text-decoration:none}.nr img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}.nr time{display:block;margin-top:14px;color:#41557a;font-size:15px}.nr b{font-weight:650;font-size:19px;line-height:1.35}.nr a:hover b{color:var(--blue);text-decoration:underline;text-underline-offset:5px}
+footer{background:var(--blue);color:#fff;padding:clamp(44px,5vw,84px) var(--pad) 28px}
+.ft{display:grid;grid-template-columns:minmax(0,1.3fr) 1fr 1fr;gap:36px}.ft h3{font-size:19px;font-weight:650;margin-bottom:8px}.ft p a{text-underline-offset:4px}
+.ft h2{margin-bottom:24px}footer small{display:block;margin-top:48px;font-size:15px}
+@media(max-width:960px){nav{flex-wrap:wrap;overflow:visible;gap:6px 18px}.prod li.on{border-color:var(--steel)}.prod li.on a{color:inherit}.prod,.build,.ft,.nr{grid-template-columns:1fr}.show{display:none}.build .txt{padding:8px var(--pad) 36px}.build .again{margin-left:var(--pad)}.six{grid-template-columns:repeat(2,minmax(0,1fr))}.lg{grid-template-columns:1fr}.lg figure:first-child{grid-row:auto}.nr a{display:grid;grid-template-columns:120px 1fr;column-gap:16px}.nr img{grid-row:span 2}.nr time{margin:0}.prod{padding-bottom:40px}}
+</style></head><body data-v="1">
 <header>
- <a class="logo" href="/prodmash/"><img src="a/logo.webp" width="688" height="86" alt="МелитопольПродмаш"></a>
- <nav aria-label="Главное меню"><a href="/prodmash/equipment/">Оборудование</a><a href="/prodmash/spares/">Запчасти</a><a href="/prodmash/articles/">Статьи</a><a href="/prodmash/contacts/">Контакты</a></nav>
+ <a class="logo" href="/prodmash/novyi/"><img src="a/logo.webp" width="688" height="86" alt="МелитопольПродмаш"></a>
+ <nav aria-label="Главное меню"><a href="/prodmash/equipment/">Оборудование</a><a href="/prodmash/spares/">Запчасти</a><a href="/prodmash/news/">Новости</a><a href="/prodmash/articles/">Статьи</a><a href="/prodmash/contacts/">Контакты</a></nav>
  <div class="tel"><a href="mailto:zakaz@prodmash.com">zakaz@prodmash.com</a><a href="tel:+380999060702">+38 (099) 906-07-02</a></div>
 </header>
 <main>
 <section class="hero v1"><div class="pic"><img src="a/liniya11.webp" srcset="a/liniya11-m.webp 1400w, a/liniya11.webp 2600w" sizes="(max-width:960px) 135vw, 100vw" width="2600" height="1337" fetchpriority="high" alt="Линия розлива в стекло: бутылкомоечная машина, розлив, этикетировка, упаковка"></div><div class="txt"><h1>Линии розлива напитков</h1><p class="lead">Производим линии и отдельные машины от 500 до 12 000 бутылок в час. Поставляем, запускаем и обслуживаем.</p><div class="act"><a class="btn" href="/prodmash/contacts/">Запрос за минуту</a><a class="alt" href="/prodmash/equipment/">Все машины</a></div></div></section>
-<section class="hero v2"><div class="in"><div class="txt"><h1>Линии розлива напитков</h1><p class="lead">Производим линии и отдельные машины от 500 до 12 000 бутылок в час. Поставляем, запускаем и обслуживаем.</p><div class="act"><a class="btn" href="/prodmash/contacts/">Запрос за минуту</a><a class="alt" href="/prodmash/equipment/">Все машины</a></div></div><div class="vid"><video src="a/triblok.mp4" poster="a/triblok_end.webp" width="1600" height="900" muted playsinline preload="none" aria-label="Триблок розлива собирается по деталям"></video><button class="again" type="button" hidden>Собрать ещё раз</button></div></div></section>
-<section class="hero v3"><div class="in"><div class="txt"><h1>Линии розлива напитков</h1><p class="lead">Производим линии и отдельные машины от 500 до 12 000 бутылок в час. Поставляем, запускаем и обслуживаем.</p><div class="act"><a class="btn" href="/prodmash/contacts/">Запрос за минуту</a><a class="alt" href="/prodmash/equipment/">Все машины</a></div></div><div class="pic" role="img" aria-label="Линия розлива Продмаш в цехе"></div></div></section>
-<section class="mach"><h2>Оборудование</h2><div class="row">
-<a href="/prodmash/equipment/rozliv-pet/"><span><img loading="lazy" src="a/m_triblok.webp" alt=""></span><b>Триблок розлива</b><p>Ополаскивает, наполняет и укупоривает</p></a>
-<a href="/prodmash/equipment/rozliv-keg/"><span><img loading="lazy" src="a/m_keg.webp" alt=""></span><b>Розлив КЕГ</b><p>Моет и наполняет кеги от 15 до 50 л</p></a>
-<a href="/prodmash/equipment/vspomogatelnoe-oborudovanie/"><span><img loading="lazy" src="a/m_etiket.webp" alt=""></span><b>Этикетировочная машина</b><p>Наклеивает бумажную этикетку</p></a>
-<a href="/prodmash/equipment/vspomogatelnoe-oborudovanie-4/"><span><img loading="lazy" src="a/m_sat.webp" alt=""></span><b>Сатуратор-миксер</b><p>Насыщает напиток углекислотой</p></a>
-</div></section>
+<section class="prod"><div><h2>Что будете разливать?</h2><ul><li><a href="/prodmash/equipment/monoblok-gazirovannye-napitki/" data-i="gaz">Вода и газированные напитки</a><p>Моноблок розлива и укупорки</p></li><li><a href="/prodmash/equipment/rozliv-alkogolya-triblok/" data-i="vodka">Вино, водка, коньяк</a><p>Триблок до 6000 бутылок в час</p></li><li><a href="/prodmash/equipment/oborudovanie-rozliva/" data-i="steklo">Напитки в стекле</a><p>Розлив газированных напитков в стеклянную бутылку</p></li><li><a href="/prodmash/equipment/rozliv-keg/" data-i="keg">Пиво и напитки в кегах</a><p>Мойка и наполнение кег от 15 до 50 л</p></li><li><a href="/prodmash/equipment/rozliv-moloka/" data-i="moloko">Молочные продукты</a><p>Триблок для молока</p></li><li><a href="/prodmash/equipment/19l-avtomaticheskiy-rozliv/" data-i="l19">Вода в бутылях 19 л</a><p>Автоматический розлив</p></li><li><a href="/prodmash/equipment/monoblok-farmatsevtika/" data-i="farma">Лекарства и жидкости во флаконах</a><p>Моноблок для фармацевтики</p></li></ul></div><div class="show"><img data-p="gaz" src="a/gaz.webp" loading="lazy" alt="Моноблок розлива и укупорки"><img data-p="vodka" src="a/vodka.webp" loading="lazy" alt="Триблок до 6000 бутылок в час" hidden><img data-p="steklo" src="a/steklo.webp" loading="lazy" alt="Розлив газированных напитков в стеклянную бутылку" hidden><img data-p="keg" src="a/keg.webp" loading="lazy" alt="Мойка и наполнение кег от 15 до 50 л" hidden><img data-p="moloko" src="a/moloko.webp" loading="lazy" alt="Триблок для молока" hidden><img data-p="l19" src="a/l19.webp" loading="lazy" alt="Автоматический розлив" hidden><img data-p="farma" src="a/farma.webp" loading="lazy" alt="Моноблок для фармацевтики" hidden></div></section>
+<section class="build"><div class="vid"><video src="a/triblok.mp4" poster="a/triblok_end.webp" width="1600" height="900" muted playsinline preload="none" aria-label="Триблок розлива собирается по деталям"></video><button class="again" type="button">Показать сборку</button></div><div class="txt"><h2>Три операции в одной машине</h2><p>Триблок ополаскивает бутылку, наполняет её и укупоривает. Посмотрите, из чего он состоит.</p><div class="act"><a class="alt" href="/prodmash/equipment/rozliv-pet/">Розлив в ПЭТ</a><a class="alt" href="/prodmash/equipment/rozliv-alkogolya-triblok/">Розлив алкоголя</a></div></div></section>
+<section class="mach"><h2>Остальные машины линии</h2><div class="row six"><a href="/prodmash/equipment/butylkomoechnaya-mashina/"><span><img loading="lazy" src="a/moyka.webp" alt=""></span><b>Бутылкомоечная машина</b><p>Моет стеклянные бутылки от 0,25 до 1 л</p></a><a href="/prodmash/equipment/vspomogatelnoe-oborudovanie/"><span><img loading="lazy" src="a/etiket.webp" alt=""></span><b>Этикетировочная машина</b><p>Клеит бумажную этикетку, кольеретку и контрэтикетку</p></a><a href="/prodmash/equipment/vspomogatelnoe-oborudovanie-6/"><span><img loading="lazy" src="a/upak.webp" alt=""></span><b>Упаковщик ПЭТ 6000</b><p>Собирает бутылки в групповую упаковку</p></a><a href="/prodmash/equipment/vspomogatelnoe-oborudovanie-4/"><span><img loading="lazy" src="a/saturator.webp" alt=""></span><b>Сатуратор-миксер</b><p>Насыщает напиток углекислотой</p></a><a href="/prodmash/equipment/vyduv-poluavtomat/"><span><img loading="lazy" src="a/vyduv.webp" alt=""></span><b>Выдув ПЭТ-бутылок</b><p>Полуавтомат для небольших и средних производств</p></a><a href="/prodmash/equipment/vodopodgotovka/"><span><img loading="lazy" src="a/voda.webp" alt=""></span><b>Водоподготовка</b><p>Очищает воду перед розливом</p></a></div><p class="more"><a class="btn b" href="/prodmash/equipment/">Все машины</a></p></section>
 <section class="parts"><div><h2>У вас машина Продмаш?</h2><p>Поставляем запчасти, ремонтируем и переделываем под новую бутылку, пробку или этикетку.</p></div><a class="btn" href="/prodmash/spares/">Запчасти и сервис</a></section>
-<p class="note">Пробная страница: сейчас выбираем только первый экран. Остальное показано для примера.</p>
+<section class="lines"><h2>Проекты линий</h2><div class="lg"><figure><img loading="lazy" src="a/pr_shah.webp" alt="Линия розлива в стекло в цехе, проект Шахрисабз"><figcaption>Шахрисабз</figcaption></figure><figure><img loading="lazy" src="a/pr_dnepr.webp" alt="План линии розлива в помещении, проект Днепр"><figcaption>Днепр</figcaption></figure><figure><img loading="lazy" src="a/pr_zakarp.webp" alt="Линия розлива в цехе, проект Закарпатье"><figcaption>Закарпатье</figcaption></figure></div></section>
+<section class="news"><h2>Новости компании</h2><div class="nr"><a href="/prodmash/news/otkrytie-proizvodstva/"><img loading="lazy" src="/prodmash/upload/resize_cache/iblock/120/360_240_2/1204ae0c1fecc69fd6c65019b409bf1e.webp" width="360" height="240" alt=""><time>01.02.2026</time><b>Открытие производства в Чехии</b></a><a href="/prodmash/news/zapusk-vysokoproizvoditelnoy-liniyu-rozliva-kombuchi/"><img loading="lazy" src="/prodmash/upload/resize_cache/iblock/343/360_240_2/3432e526b3cdd02eb6d9a1a934aab626.webp" width="360" height="240" alt=""><time>26.09.2025</time><b>Запустили линию розлива комбучи: 6000 банок в час</b></a><a href="/prodmash/news/novyy-vid-deyatelnosti/"><img loading="lazy" src="/prodmash/upload/resize_cache/iblock/1ce/360_240_2/1ce8220f8f12570ed5615334ef8a3da6.webp" width="360" height="240" alt=""><time>02.06.2024</time><b>Демонтаж и перевозка оборудования розлива в Европе</b></a></div></section>
 </main>
-<div class="sw" role="group" aria-label="Вариант первого экрана"><em>Вариант</em><button data-s="1">1</button><button data-s="2">2</button><button data-s="3">3</button></div>
+<footer><div class="ft"><div><h2>Расскажите, что хотите разливать</h2><a class="btn" href="/prodmash/contacts/">Запрос за минуту</a></div>
+<div><h3>Чехия</h3><p>EnerVeles s.r.o., Прага<br><a href="tel:+420773316315">+420 773 316 315</a><br><a href="https://wa.me/420773316315">WhatsApp</a><br><a href="mailto:info@enerveles.com">info@enerveles.com</a></p></div>
+<div><h3>Украина</h3><p>ООО «Мелитопольпродмаш Украина», Киев<br><a href="tel:+380999060702">+38 (099) 906-07-02</a><br><a href="mailto:zakaz@prodmash.com">zakaz@prodmash.com</a></p></div></div>
+<small>2026 © МелитопольПродмаш</small></footer>
 <script>
-var B=document.body,v=document.querySelector('video'),ag=document.querySelector('.again'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-function set(n){B.dataset.v=n;document.querySelectorAll('.sw button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.s==n)});history.replaceState(null,'','#'+n);if(n=='2'&&!calm){play()}else{v.pause()}}
-function play(){ag.hidden=true;v.currentTime=0;v.play().catch(function(){ag.hidden=false})}
-v.onended=function(){ag.hidden=false};ag.onclick=play;if(calm)ag.hidden=false;
-document.querySelectorAll('.sw button').forEach(function(b){b.onclick=function(){scrollTo(0,0);set(b.dataset.s)}});
-set(/^#[123]$/.test(location.hash)?location.hash[1]:'1');
+var li=[].slice.call(document.querySelectorAll('.prod li')),im=[].slice.call(document.querySelectorAll('.show img'));
+function pick(k){li.forEach(function(x,i){x.classList.toggle('on',i==k)});im.forEach(function(x,i){x.hidden=i!=k})}
+li.forEach(function(x,i){x.addEventListener('mouseenter',function(){pick(i)});x.addEventListener('focusin',function(){pick(i)})});pick(0);
+var v=document.querySelector('video'),b=document.querySelector('.again');
+function play(){b.hidden=true;v.currentTime=0;v.play().catch(function(){b.hidden=false})}
+b.onclick=play;v.onended=function(){b.hidden=false;b.textContent='Собрать ещё раз'};
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){o.disconnect();play()}},{threshold:.6});o.observe(v)}
 </script></body></html>
