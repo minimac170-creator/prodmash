@@ -1,0 +1,184 @@
+# МелитопольПродмаш
+
+> Завод оборудования для розлива напитков: линии и отдельные машины от 500 до 12 000 бутылок в час, запчасти и сервис. Украина и Чехия.
+
+Телефон: +38 (098) 510 74 60, +420 774 203 598. Почта: zakaz@prodmash.com, eu@redrhino-eu.com
+
+## Оборудование
+
+- [Моноблок для газированных напитков](https://prodmash.com/equipment/monoblok-gazirovannye-napitki/): Моноблок наливает газированный напиток под давлением и сразу закрывает бутылку. Обе операции идут на одной раме и от одного привода.
+- [Триблок для вина и водки](https://prodmash.com/equipment/rozliv-alkogolya-triblok/): Триблок ополаскивает бутылку, наливает напиток и закрывает её. Три операции идут подряд в одной машине.
+- [Розлив молока](https://prodmash.com/equipment/rozliv-moloka/): Триблок разливает молоко и кисломолочные продукты в ПЭТ-бутылки. Он ополаскивает бутылку, наполняет её и закручивает крышку.
+- [Мойка и розлив кег](https://prodmash.com/equipment/rozliv-keg/): Машина моет металлические кеги внутри и наполняет их пивом, лимонадом, вином или водой. За час проходит до 35 кег по 50 л.
+- [Бутыли 19 л, автомат](https://prodmash.com/equipment/19l-avtomaticheskiy-rozliv/): Машина моет оборотные бутыли, наливает воду и ставит колпак. Вручную бутыль только ставят на входе и снимают на выходе.
+- [Сатуратор](https://prodmash.com/equipment/vspomogatelnoe-oborudovanie-4/): Сатуратор насыщает воду углекислым газом и смешивает её с сиропом. Готовый напиток сразу идёт на машину розлива.
+- [Этикетировщик, бумага](https://prodmash.com/equipment/vspomogatelnoe-oborudovanie/): Машина клеит бумажную этикетку на холодный клей. За один оборот она наносит этикетку, контрэтикетку и кольеретку.
+- [Упаковщик ПЭТ 6000](https://prodmash.com/equipment/vspomogatelnoe-oborudovanie-6/): Упаковщик собирает ПЭТ-бутылки в группу, обёртывает термоплёнкой и усаживает её в горячем тоннеле. На выходе получается плотный пакет.
+- [Водоподготовка](https://prodmash.com/equipment/vodopodgotovka/): Водоподготовка очищает воду до того, как из неё сделают напиток. От воды зависит вкус: лимонад состоит из неё примерно на 90 %.
+- [Розлив в ПЭТ](https://prodmash.com/equipment/rozliv-pet/): Триблок ополаскивает ПЭТ-бутылку, наливает напиток и закручивает крышку. Бутылка едет через все три карусели за горлышко.
+- [Розлив газированных напитков в стекло](https://prodmash.com/equipment/oborudovanie-rozliva/): Машина разливает газированные напитки в стеклянную бутылку. Она ополаскивает её, заполняет углекислым газом, наливает и закрывает.
+- [Розлив тихих напитков](https://prodmash.com/equipment/upakovochnye-mashiny/): Машина наливает напитки без газа и сразу закрывает бутылку. Налив идёт под вакуумом: воздух отсасывается, напиток стекает сам.
+- [Моноблок для фармацевтики](https://prodmash.com/equipment/monoblok-farmatsevtika/): Моноблок наливает препарат во флаконы и закрывает их. Обе операции идут в закрытой камере.
+- [Укупорочная машина](https://prodmash.com/equipment/ukuporochnaya-mashina/): Машина закрывает наполненные бутылки. Она ставит колпачок на горлышко и закручивает или обжимает его.
+- [Укупорка корковой пробкой](https://prodmash.com/equipment/ukupor-korkovoy-probkoy/): Машина закрывает бутылки корковой пробкой. Губки сжимают пробку, и шток вводит её в горлышко.
+- [Бутылкомоечная машина](https://prodmash.com/equipment/butylkomoechnaya-mashina/): Машина моет стеклянные бутылки, которые вернулись от покупателей. Она отмачивает их, смывает старую этикетку и ополаскивает чистой водой.
+- [Ополаскивающая машина](https://prodmash.com/equipment/opolaskivayushchaya-mashina/): Машина ополаскивает новые бутылки перед розливом. Она переворачивает их, промывает изнутри и ставит обратно.
+- [Рециркуляция](https://prodmash.com/equipment/sistema-retserkulyatsii/): Система собирает воду после ополаскивания бутылок, фильтрует и подаёт её снова. Чистой воды уходит меньше.
+- [Сушка бутылок](https://prodmash.com/equipment/sushka-bytylok/): Машина сдувает с бутылок воду и конденсат перед этикетировкой. На сухой бутылке этикетка держится, на мокрой сползает.
+- [Бракераж](https://prodmash.com/equipment/brakerazh-butylok/): Машина показывает оператору каждую бутылку на просвет. Он видит осадок, стекло, низкий уровень или плохую укупорку и убирает такую бутылку.
+- [Этикетировщик, плёнка](https://prodmash.com/equipment/vspomogatelnoe-oborudovanie-3/): Машина обёртывает бутылку плёночной этикеткой из рулона. Она отрезает этикетку по метке, наносит горячий клей и накатывает на бутылку.
+- [Самоклеящаяся этикетка](https://prodmash.com/equipment/samokleyashchayasya-etiketka/): Машина клеит готовые самоклеящиеся этикетки. Клей уже нанесён на этикетку, готовить его не нужно.
+- [Акцизная марка](https://prodmash.com/equipment/aktsiznaya-marka/): Машина клеит бумажную акцизную марку на бутылку. Марка ложится поверх пробки и рвётся при вскрытии.
+- [Термотоннель](https://prodmash.com/equipment/termotonnel/): Термотоннель усаживает колпачок из плёнки на горлышке бутылки. Плёнка сжимается от тепла и плотно обтягивает пробку.
+- [Упаковщик ПЭТ 3000](https://prodmash.com/equipment/upakovshchik-pet-3000/): Упаковщик собирает бутылки в группу, обёртывает плёнкой и усаживает её в тоннеле. Пакет удобно нести и ставить на поддон.
+- [Упаковщик для стекла](https://prodmash.com/equipment/vspomogatelnoe-oborudovanie-5/): Упаковщик собирает стеклянные бутылки в группу и обтягивает термоплёнкой. Бутылки стоят плотно и не бьются друг о друга.
+- [Розлив и укупорка, полуавтомат](https://prodmash.com/equipment/rozliv-ukupor-poluavtomat/): Комплект из двух машин: одна наливает, вторая закрывает. Оператор сам ставит и переносит бутылки.
+- [Бутыли 19 л, полуавтомат](https://prodmash.com/equipment/19l-poluavtomat/): Машина моет бутыли 19 л горячим раствором снаружи и внутри. Рядом стоит установка, которая наливает воду и закрывает бутыль.
+- [Ополаскиватель, полуавтомат](https://prodmash.com/equipment/opolaskivatel-poluavtomat/): Ополаскиватель промывает новые бутылки водой, которая прошла через фильтр. Бутылки ставит и снимает оператор.
+- [Самоклеящаяся этикетка, полуавтомат](https://prodmash.com/equipment/samokleyka-poluavtomat/): Машина клеит самоклеящуюся этикетку на бутылку, которую ставит оператор. Точность – до 2 мм.
+- [Выдув ПЭТ-бутылок, полуавтомат](https://prodmash.com/equipment/vyduv-poluavtomat/): Машина делает ПЭТ-бутылку из заготовки – преформы. Печь разогревает её, а сжатый воздух раздувает в форме.
+- [Купажное отделение](https://prodmash.com/equipment/kupazhnoe-otdelenie/): В купажном отделении готовят сироп для лимонада. Там растворяют сахар, добавляют вкус и цвет и подают сироп на сатуратор.
+- [Ёмкости](https://prodmash.com/equipment/emkosti-dlya-vody/): Ёмкости хранят воду, сироп, вино, спирт и готовый напиток. Они дают запас, и линия не останавливается, если подача прервалась.
+- [Холодильная установка](https://prodmash.com/equipment/kholodilnaya-ustanovka/): Установка охлаждает воду или напиток и держит заданную температуру.
+- [Компрессорная станция](https://prodmash.com/equipment/kompressornaya-stantsiya/): Станция сжимает воздух, сушит его и очищает. Она нужна для выдува ПЭТ-бутылок и для пневматики на линии.
+- [Ленточный транспортёр](https://prodmash.com/equipment/transporter-lentochnyy/): Транспортёр перевозит бутылки между машинами линии. Он же даёт запас: если одна машина встала, соседняя ещё работает.
+- [Воздушный транспортёр](https://prodmash.com/equipment/transporter-butylok/): Воздушный транспортёр перевозит пустые ПЭТ-бутылки. Они висят на кольце горлышка, а поток воздуха толкает их вперёд.
+- [Накопительный стол](https://prodmash.com/equipment/nakopitelnyy-stol/): Стол собирает бутылки перед машиной или после неё. Круглая столешница вращается, и бутылки сами подходят к выходу.
+- [Электрошкаф управления](https://prodmash.com/equipment/elektoshkaf-upravleniya/): Шкаф управляет машинами линии из одного места. В нём стоят контроллер, автоматы, пускатели и преобразователи частоты.
+
+## Запчасти и сервис
+
+- [Запчасти](https://prodmash.com/spares/): наливательные патроны, укупорочные головки, центраторы, резиновые детали, комплекты переналадки, магазины этикеток, паллеты
+
+## Статьи
+
+- [Как посчитать производительность линии розлива](https://prodmash.com/articles/kak-poschitat-proizvoditelnost-linii-rozliva/): Простая формула и пример: сколько бутылок в час вам нужно.
+- [Бумага, плёнка или самоклейка: какую этикетку выбрать](https://prodmash.com/articles/bumaga-plenka-ili-samokleyka-kakuyu-etiketku-vybrat/): Сравнение трёх этикеток: клей, бутылка, влага, скорость.
+- [Что подготовить в цехе к монтажу линии розлива](https://prodmash.com/articles/chto-podgotovit-v-tsekhe-k-montazhu-linii-rozliva/): Электричество, вода, воздух, пол и слив: список до приезда машин.
+- [Розлив воды в бутыли 19 л: какое оборудование нужно](https://prodmash.com/articles/kak-otkryt-rozliv-vody-v-butyli-19-litrov/): От скважины до готовой бутыли: этапы и машины.
+- [Сколько углекислого газа удержит напиток](https://prodmash.com/articles/skolko-uglekislogo-gaza-v-napitke/): Таблица по температуре и причины, почему лимонад выдыхается.
+- [Как перевести линию розлива на другую бутылку](https://prodmash.com/articles/perenaladka-linii-rozliva-na-druguyu-butylku/): Какие детали меняют на каждой машине и что проверить после.
+- [Изобарический розлив: как наливают напитки с газом](https://prodmash.com/articles/izobaricheskiy-rozliv/): Почему лимонад и пиво не выплёскиваются из бутылки при наливе.
+- [Гравитационный розлив: как наливают вино, водку и воду](https://prodmash.com/articles/gravitatsionnyy-rozliv-napitkov/): Напиток течёт сам, а небольшой вакуум помогает не терять капли.
+- [Линия розлива: из чего состоит и как выбрать](https://prodmash.com/articles/proizvodstvo-napitkov-liniya-rozliva-i-raznovidnosti-oborudovaniya/): Какие машины нужны для ПЭТ и для стекла, чем автомат отличается от полуавтомата.
+- [Кеги: какие бывают и как их готовят к розливу](https://prodmash.com/articles/pivnoy-keg/): Объёмы, формы DIN и Euro, мойка и налив металлической кеги.
+- [Укупорочная головка для алюминиевого колпачка: устройство и настройка](https://prodmash.com/articles/ukuporochnaya-golovka-vintovoy-alyuminievyy-kolpachok/): Как ролики накатывают резьбу и как выставить усилие.
+- [Укупорочная головка для ПЭТ: как закручивается крышка](https://prodmash.com/articles/ukuporochnaya-golovka-pet-zakatochnayagolovka/): Магнитная муфта, центраторы и резьба 28 и 38 мм.
+- [Корковая пробка: из чего её делают и как закрывают бутылку](https://prodmash.com/articles/istoriya-korkovoy-probki/): История, материал, виды пробок и работа укупорочной машины.
+- [Кронен-пробка: история и виды пивных пробок](https://prodmash.com/articles/istoriya-pivnoy-probki-raznovidnosti/): Кто придумал «корону», чем она отличается от Twist-off и Ring-pull.
+- [Бугельная пробка: как устроена и где применяется](https://prodmash.com/articles/bugelnaya-probka/): Многоразовая пробка на проволочном замке для пива и лимонада.
+- [Тара для пива: стекло, ПЭТ, банка или кег](https://prodmash.com/articles/pivnaya-tara-banki-butylki-kegi/): Сравнение четырёх упаковок по весу, газу, цене и оборудованию.
+- [Спортивные напитки: из чего состоят и как их разливают](https://prodmash.com/articles/sportivnye-napitki/): Вода, сахар и соли: что учесть при производстве.
+- [Минеральная вода: виды и как её разливают](https://prodmash.com/articles/mineralnaya-voda-polza-i-vred/): Столовая, лечебно-столовая и лечебная, с газом и без газа.
+- [Что такое ПЭТ и почему в нём продают напитки](https://prodmash.com/articles/ukreplenie-i-razvitie-2/): Свойства пластика, вес бутылки, преформа и выдув.
+- [Био-ПЭТ: чем отличается бутылка из растительного сырья](https://prodmash.com/articles/sozdanie-form-razvitiya/): Что такое био-ПЭТ и нужно ли менять под него линию.
+- [Пиво: виды и что нужно для его розлива](https://prodmash.com/articles/sozdanie-form-razvitiya-2/): Низовое и верховое брожение, фильтрованное и живое, выбор тары.
+- [Как разливают жидкости: по уровню, по объёму и по весу](https://prodmash.com/articles/ukreplenie-i-razvitie/): Способы дозирования и какой подходит вашему продукту.
+
+## Новости компании
+
+- [Открыли производство в Чехии](https://prodmash.com/news/otkrytie-proizvodstva/): Новый цех делает оборудование для воды и напитков.
+- [Запустили линию розлива комбучи](https://prodmash.com/news/zapusk-vysokoproizvoditelnoy-liniyu-rozliva-kombuchi/): 6000 банок в час, банка 0,5 л. Смонтировали, подключили и наладили.
+- [Перевозим линии розлива по Европе](https://prodmash.com/news/novyy-vid-deyatelnosti/): Разбираем оборудование, упаковываем, везём и собираем на новом месте.
+
+## Архив
+
+- [Бракераж – важнейший этап производства напитков в Узбекистане](https://prodmash.com/articles/brakerazh-vazhneyshiy-etap-proizvodstva-napitkov-v-uzbekistane/)
+- [Электрошкаф управления - как определиться с выбором в Узбекистане](https://prodmash.com/articles/elektroshkaf-upravleniya-kak-opredelitsya-s-vyborom-v-uzbekistane/)
+- [Этикетировочный аппарат для бумажной и полипропиленовой этикетки на бутылки Казахстан](https://prodmash.com/articles/etiketirovochnyy-apparat-dlya-bumazhnoy-i-polipropilenovoy-etiketki-na-butylki-kazakhstan/)
+- [Где купить бутылкомоечную машину в Узбекистане](https://prodmash.com/articles/gde-kupit-butylkomoechnuyu-mashinu-v-uzbekistane/)
+- [Где купить этикетировщик для бумажных этикеток в Узбекистане](https://prodmash.com/articles/gde-kupit-etiketirovshchik-dlya-bumazhnykh-etiketok-v-uzbekistane/)
+- [Где купить лучшее оборудование для упаковки стеклянных бутылок в Узбекистане](https://prodmash.com/articles/gde-kupit-luchshee-oborudovanie-dlya-upakovki-steklyannykh-butylok-v-uzbekistane/)
+- [Где купить миксер сатуратор для газированных напитков Беларусь](https://prodmash.com/articles/gde-kupit-mikser-saturator-dlya-gazirovannykh-napitkov-belarus/)
+- [Где купить промышленную компрессорную станцию в Узбекистане](https://prodmash.com/articles/gde-kupit-promyshlennuyu-kompressornuyu-stantsiyu-v-uzbekistane/)
+- [Где купить термотоннель для усадки колпачков в Узбекистан](https://prodmash.com/articles/gde-kupit-termotonnel-dlya-usadki-kolpachkov-v-uzbekistan/)
+- [Где купить устройство для мойки и ополаскивания бутылок в Туркменистане](https://prodmash.com/articles/gde-kupit-ustroystvo-dlya-moyki-i-opolaskivaniya-butylok-v-turkmenistane/)
+- [Качественный транспортер бутылок - принципы выбора в Туркменистане](https://prodmash.com/articles/kachestvennyy-transporter-butylok-printsipy-vybora-v-turkmenistane/)
+- [Как выбрать автоматическую укупорочную машину в Узбекистане](https://prodmash.com/articles/kak-vybrat-avtomaticheskuyu-ukuporochnuyu-mashinu-v-uzbekistane/)
+- [Как выбрать и где купить холодильную установку в Узбекистане](https://prodmash.com/articles/kak-vybrat-i-gde-kupit-kholodilnuyu-ustanovku-v-uzbekistane/)
+- [Как выбрать и купить полуавтоматическую выдувную машину Узбекистан](https://prodmash.com/articles/kak-vybrat-i-kupit-poluavtomaticheskuyu-vyduvnuyu-mashinu-uzbekistan/)
+- [Как выбрать качественные емкости для пищевой промышленности из нержавейки в Узбекистане](https://prodmash.com/articles/kak-vybrat-kachestvennye-emkosti-dlya-pishchevoy-promyshlennosti-iz-nerzhaveyki-v-uzbekistane/)
+- [Как выбрать оборудование для автоматического розлив воды в бутыли 19л в Узбекистане](https://prodmash.com/articles/kak-vybrat-oborudovanie-dlya-avtomaticheskogo-rozliv-vody-v-butyli-19l-v-uzbekistane/)
+- [Как выбрать оборудование для ПЭТ тары по доступной цене в Узбекистане](https://prodmash.com/articles/kak-vybrat-oborudovanie-dlya-pet-tary-po-dostupnoy-tsene-v-uzbekistane/)
+- [Как выбрать оборудование для розлива водки, вина, коньяка Узбекистан](https://prodmash.com/articles/kak-vybrat-oborudovanie-dlya-rozliva-vodki-vina-konyaka-uzbekistan/)
+- [Как выбрать систему рециркуляции в Узбекистане](https://prodmash.com/articles/kak-vybrat-sistemu-retsirkulyatsii-v-uzbekistane/)
+- [Как выбрать устройство для мойки и ополаскивания бутылок в Узбекистане](https://prodmash.com/articles/kak-vybrat-ustroystvo-dlya-moyki-i-opolaskivaniya-butylok-v-uzbekistane/)
+- [Купажное отделение – как выбрать оборудование в Узбекистане](https://prodmash.com/articles/kupazhnoe-otdelenie-kak-vybrat-oborudovanie-v-uzbekistane/)
+- [Купить этикетировочную машину для флекс этикетки в Узбекистане](https://prodmash.com/articles/kupit-etiketirovochnuyu-mashinu-dlya-fleks-etiketki-v-uzbekistane/)
+- [Купить накопительный стол для бутылок в Узбекистане](https://prodmash.com/articles/kupit-nakopitelnyy-stol-dlya-butylok-v-uzbekistane/)
+- [Купить оборудование для розлива молочных продуктов: молока, кефира, йогуртов в Узбекистане](https://prodmash.com/articles/kupit-oborudovanie-dlya-rozliva-molochnykh-produktov-moloka-kefira-yogurtov-v-uzbekistane/)
+- [Ленточный транспортер купить в Узбекистане](https://prodmash.com/articles/lentochnyy-transporter-kupit-v-uzbekistane-/)
+- [Линии розлива напитков в стекло и ПЭТ бутылку в Туркменистане](https://prodmash.com/articles/linii-rozliva-napitkov-v-steklo-i-pet-butylku-v-turkmenistane/)
+- [Машина для розлива тихих напитков в Узбекистане](https://prodmash.com/articles/mashina-dlya-rozliva-tikhikh-napitkov-v-uzbekistane/)
+- [Машины для розлива тихих напитков в ПЭТ и стеклянную тару Казахстан](https://prodmash.com/articles/mashiny-dlya-rozliva-tikhikh-napitkov-v-pet-i-steklyannuyu-taru-kazakhstan/)
+- [МелитопольПродмаш - производитель оборудования для розлива напитков №1 в Узбекистане](https://prodmash.com/articles/melitopolprodmash-proizvoditel-oborudovaniya-dlya-rozliva-napitkov-1-v-uzbekistane/)
+- [Миксер-сатуратор для производства газированных напитков в Узбекистане](https://prodmash.com/articles/mikser-saturator-dlya-proizvodstva-gazirovannykh-napitkov-v-uzbekistane/)
+- [Моноблок газированные напитки купить в Узбекистане](https://prodmash.com/articles/monoblok-gazirovannye-napitki-kupit-v-uzbekistane/)
+- [Моноблок розливочно-укупорочный для фармацевтики в Узбекистане](https://prodmash.com/articles/monoblok-rozlivochno-ukuporochnyy-dlya-farmatsevtiki-v-uzbekistane/)
+- [Нанесение самоклеющихся этикеток: технологический процесс и выбор оборудования в Узбекистане](https://prodmash.com/articles/nanesenie-samokleyushchikhsya-etiketok-tekhnologicheskiy-protsess-i-vybor-oborudovaniya-v-uzbekistan/)
+- [Оборудование для наклейки акцизных марок в Узбекистане](https://prodmash.com/articles/oborudovanie-dlya-nakleyki-aktsiznykh-marok-v-uzbekistane/)
+- [Оборудование для розлива молочных продуктов в Казахстане](https://prodmash.com/articles/oborudovanie-dlya-rozliva-molochnykh-produktov-v-kazakhstane/)
+- [Оборудование для упаковки стеклянных и ПЭТ бутылок в Узбекистане](https://prodmash.com/articles/oborudovanie-dlya-upakovki-steklyannykh-i-pet-butylok-v-uzbekistane/)
+- [Оборудования для упаковки ПЭТ бутылок и стеклянной тары в Туркменистане](https://prodmash.com/articles/oborudovaniya-dlya-upakovki-pet-butylok-i-steklyannoy-tary-v-turkmenistane/)
+- [Оборудования для упаковки ПЭТ-тары в Узбекистане - упаковщик ПЭТ 6000](https://prodmash.com/articles/oborudovaniya-dlya-upakovki-pet-tary-v-uzbekistane-upakovshchik-pet-6000/)
+- [Полуавтомат для розлива воды 19 литров в Узбекистане](https://prodmash.com/articles/poluavtomat-dlya-rozliva-vody-19-litrov-v-uzbekistane/)
+- [Полуавтоматический ополаскиватель бутылок в Узбекистане, чистота - это важно](https://prodmash.com/articles/poluavtomaticheskiy-opolaskivatel-butylok-v-uzbekistane-chistota-eto-vazhno/)
+- [Промышленная водоподготовка в Узбекистане](https://prodmash.com/articles/promyshlennaya-vodopodgotovka-v-uzbekistane/)
+- [Разливочно-укупорочная машина полуавтомат в Узбекистане: где купить по доступной цене](https://prodmash.com/articles/razlivochno-ukuporochnaya-mashina-poluavtomat-v-uzbekistane-gde-kupit-po-dostupnoy-tsene/)
+- [Розлив газированных и тихих напитков в ПЭТ в Беларуси](https://prodmash.com/articles/rozliv-gazirovannykh-i-tikhikh-napitkov-v-pet-v-belarusi/)
+- [Розлив газированных и тихих напитков в ПЭТ в Узбекистане](https://prodmash.com/articles/rozliv-gazirovannykh-i-tikhikh-napitkov-v-pet-v-uzbekistane/)
+- [Розлив газированных напитков в стеклянную бутылку Беларусь](https://prodmash.com/articles/rozliv-gazirovannykh-napitkov-v-steklyannuyu-butylku-belarus/)
+- [Розлив газированных напитков в стеклянную бутылку Узбекистан](https://prodmash.com/articles/rozliv-gazirovannykh-napitkov-v-steklyannuyu-butylku-uzbekistan/)
+- [Розлив в КЕГи Казахстан](https://prodmash.com/articles/rozliv-v-kegi-kazakhstan/)
+- [Самоклейка полуавтомат: где лучше купить и как выбрать оборудование в Беларуси](https://prodmash.com/articles/samokleyka-poluavtomat-gde-luchshe-kupit-i-kak-vybrat-oborudovanie-v-belarusi/)
+- [Технологическая мойка бутылок на производстве в Беларуси](https://prodmash.com/articles/tekhnologicheskaya-moyka-butylok-na-proizvodstve-v-belarusi/)
+- [Транспортер бутылок - как выбрать надежный вариант для производства Узбекистан](https://prodmash.com/articles/transporter-butylok-kak-vybrat-nadezhnyy-variant-dlya-proizvodstva-uzbekistan/)
+- [Укупор корковой пробкой в Узбекистане: как выбрать надежное оборудование](https://prodmash.com/articles/ukupor-korkovoy-probkoy-v-uzbekistane-kak-vybrat-nadezhnoe-oborudovanie/)
+- [Выбираем этикетировщик полуавтоматического типа в Узбекистане](https://prodmash.com/articles/vybiraem-etiketirovshchik-poluavtomaticheskogo-tipa-v-uzbekistane/)
+- [Выбираем оборудование для розлива пива и кваса в КЕГи в Узбекистане](https://prodmash.com/articles/vybiraem-oborudovanie-dlya-rozliva-piva-i-kvasa-v-kegi-v-uzbekistane/)
+- [Выбор этикетировочных машин для нанесения флекс и бумажных этикеток Узбекистан](https://prodmash.com/articles/vybor-etiketirovochnykh-mashin-dlya-naneseniya-fleks-i-bumazhnykh-etiketok-uzbekistan/)
+- [Выбор оборудование для сушки бутылок в Узбекистане](https://prodmash.com/articles/vybor-oborudovanie-dlya-sushki-butylok-v-uzbekistane/)
+- [С праздником весны !](https://prodmash.com/news/s-prazdnikom-vesny-/)
+- [Зустріч Нового року – це дивовижна пора](https://prodmash.com/news/zustrich-novogo-roku-tse-divovizhna-pora/)
+- [Выставка Brau Beviale 2019](https://prodmash.com/news/vystavka-brau-beviale-2019/)
+- [Вода Dasani](https://prodmash.com/news/voda-dasani/)
+- [Sidel ультралегкая бутылка](https://prodmash.com/news/sidel-ultralegkaya-butylka/)
+- [С праздником !](https://prodmash.com/news/s-prazdnikom-/)
+- [Запрет ПЭТ Беларусь](https://prodmash.com/news/zapret-pet-belarus/)
+- [Суперкубок в США](https://prodmash.com/news/superkubok-v-ssha-/)
+- [С Наступающим Новым Годом, с Рождеством!](https://prodmash.com/news/s-nastupayushchim-novym-godom-s-rozhdestvom/)
+- [Tuborg Christmas Brew](https://prodmash.com/news/tuborg-christmas-brew/)
+- [Guinness в бочки бурбона](https://prodmash.com/news/guinness-v-bochki-burbona/)
+- [Stella Artois Обновленный дизайн](https://prodmash.com/news/stella-artois-obnovlennyy-dizayn/)
+- [Teslaquilla](https://prodmash.com/news/teslaquilla/)
+- [Finlandia новая упаковка](https://prodmash.com/news/finlandia-novaya-upakovka/)
+- [United Caps и Braskem](https://prodmash.com/news/united-caps-i-braskem/)
+- [Bacardi Bosford Rose](https://prodmash.com/news/bacardi-bosford-rose/)
+- [Cooleo двойные стенки](https://prodmash.com/news/cooleo-dvoynye-stenki/)
+- [Heineken Solar Power](https://prodmash.com/news/heineken-solar-power/)
+- [Ball и Heineken](https://prodmash.com/news/ball-i-heineken/)
+- [Nestlé оборотная упаковка](https://prodmash.com/news/nestl-oborotnaya-upakovka/)
+- [Обновление спрайт](https://prodmash.com/news/obnovlenie-sprayt/)
+- [C 8 марта !](https://prodmash.com/news/c-8-marta-/)
+- [Cola Georgia peach и California raspberry](https://prodmash.com/news/cola-georgia-peach-i-california-raspberry-/)
+- [Республика Узбекистан оборотная тара](https://prodmash.com/news/respublika-uzbekistan-oborotnaya-tara/)
+- [Пиво без вреда окружающей природы](https://prodmash.com/news/pivo-bez-vreda-okruzhayushchey-prirody/)
+- [Johnnie walker year of the dog](https://prodmash.com/news/johnnie-walker-year-of-the-dog/)
+- [Coca-Cola Star Wars](https://prodmash.com/news/coca-cola-star-wars/)
+- [С новым годом !](https://prodmash.com/news/s-novym-godom/)
+- [Вино "Ходячие"](https://prodmash.com/news/vino-khodyachie/)
+- [Новогодняя "Боржоми"](https://prodmash.com/news/novogodnyaya-borzhomi/)
+- [Виски в елочных шарах](https://prodmash.com/news/viski-v-elochnykh-sharakh/)
+- [Тёмный ром Bacardi](https://prodmash.com/news/tyemnyy-rom-bacardi/)
+- [Бренд Guinness коллекционные банки](https://prodmash.com/news/brend-guinness-kollektsionnye-banki-/)
+- [Уникальность бренда – в терруаре](https://prodmash.com/news/unikalnost-brenda-v-terruare/)
+- [Бренд шампанского Krug](https://prodmash.com/news/brend-shampanskogo-krug-/)
+- [Starbucks zombi](https://prodmash.com/news/starbucks-zombi/)
+- [Стилистика новых бутылок Schweppes](https://prodmash.com/news/stilistika-novykh-butylok-schweppes/)
+- [Участие в выставке Drinktec](https://prodmash.com/news/uchastie-v-vystavke-drinktec/)
+- [Coca-Cola запустила две новые кампании](https://prodmash.com/news/rosupack-vozvrashchaetsya-v-mvts-krokus-ekspo-2/)
+- [Болгарское пиво](https://prodmash.com/news/rosupack-vozvrashchaetsya-v-mvts-krokus-ekspo/)
+- [Новый молочный чай](https://prodmash.com/news/vnedrenie-mezhdunarodnogo-standarta-pishchevoy-bezopasnosti-iso-22-000-2/)
+- [Пепси с новой идеей](https://prodmash.com/news/vnedrenie-mezhdunarodnogo-standarta-pishchevoy-bezopasnosti-iso-22-000/)
+- [Новое оформление Bacardi](https://prodmash.com/news/vystavka-foodweek-2017-2/)
+- [Anheuser-Busch InBev открывает первую](https://prodmash.com/news/vystavka-foodweek-2017/)
