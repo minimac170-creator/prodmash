@@ -26,3 +26,6 @@
 .p-ye ul{list-style:none;padding:0}.p-ye li{position:relative;padding-left:26px}.p-ye li:before{content:"";position:absolute;left:0;top:.480em;width:12px;height:12px;border-radius:50%;background:var(--ink)}
 .p-t td{overflow-wrap:break-word}@media(max-width:760px){.p-3 .cd:nth-last-child(2):nth-child(odd):has(+.p-y){grid-column:1/-1}}
 .p-top.x12{display:block;min-height:0;height:auto;padding:0}.p-top.x12>.c{padding:clamp(14px,1.400vw,32px) 0 clamp(40px,3.800vw,84px)!important;margin-block:0!important;min-height:0!important;height:auto!important}
+
+/* «Другое оборудование» */
+.p-hd{display:flex;align-items:center;justify-content:space-between;gap:14px 24px;flex-wrap:wrap}.p-s a.p-all{padding:.720em 1.400em;border-radius:99px;background:#eaf3fd;color:var(--d);font-weight:700;font-size:clamp(16px,1.060vw,21px);text-decoration:none;transition:background .2s,color .2s}.p-s a.p-all:hover{background:var(--b);color:#fff}
