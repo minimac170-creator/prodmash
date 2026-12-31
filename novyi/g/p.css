@@ -1,5 +1,5 @@
 /* внутренние страницы */
-.pgx{overflow-x:clip}.pgx h2{font-size:clamp(25px,2.100vw,46px);line-height:1.150}.pgx section{scroll-margin-top:20px}
+.pgx{overflow-x:clip}:where(.pgx main) h2{font-size:clamp(25px,2.100vw,46px);line-height:1.150}.pgx section{scroll-margin-top:20px}
 .p-top{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:radial-gradient(circle at 74% 105%,#3c98f2 0 21vw,#1f82e4 21.060vw 27vw,#0b70cf 27.060vw 34vw,#0262b8 34.060vw 42vw,#0156a3 42.060vw 52vw,#014c93 52.060vw)}
 .p-top .c{position:relative;padding:clamp(20px,2.200vw,50px) 0 clamp(40px,4.200vw,96px)}
 .p-cr{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:clamp(14px,.900vw,17px);color:#ffffffd0}.p-cr a{color:inherit;text-underline-offset:3px}.p-cr>*+*:before{content:"/";display:inline-block;margin-right:10px;opacity:.6}
