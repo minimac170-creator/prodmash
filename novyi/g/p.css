@@ -214,3 +214,16 @@
 @media(max-width:860px){.w-z{height:60vw}.w-z .w-map{height:100%}#zapros{scroll-margin-top:20px}}
 @media(max-width:1300px){.w-zg{--zm:1.260}.w-z .w-te,.w-z .w-tu{font-size:23px}.w-z .w-cy{font-size:19px}}@media(max-width:860px){.w-zg{--zm:1.300}.w-z .w-te,.w-z .w-tu{font-size:26px}.w-z .w-cy{font-size:22px}}
 @media(min-width:861px) and (max-width:1000px){.w-zg{--zm:1.100}}
+.p-ar .p-t2 td:not(:last-child),.p-ar .p-t2 thead th:not(:last-child){padding-right:clamp(14px,1.200vw,28px)!important}
+.p-kr .cd.p-y{display:none}@media(min-width:1001px){.p-kr .cd.p-y{display:flex}}
+.p-sv{margin-bottom:0}.p-zz{padding-bottom:clamp(20px,1.800vw,40px)!important}
+.p-nq{justify-content:center;background:var(--y)!important;box-shadow:none!important;padding:clamp(20px,1.800vw,42px)!important}.p-nq.p-nb{background:var(--b)!important;color:#fff}.p-nq h3{margin:0 0 .400em!important;font-size:clamp(20px,1.600vw,34px)!important;line-height:1.200;padding:0!important}.p-nq p{margin:0 0 1.200em!important;padding:0!important;color:inherit!important}.p-nq .bt{align-self:flex-start}
+@media(max-width:760px){.p-rb .p-ph{height:58vw!important;min-height:0!important}}
+/* ДОВОДКА: одинаковые отступы между блоками, низ без пустой полосы, кнопки не мельче текста */
+@supports not (overflow:clip){html,body{overflow-x:hidden}}
+.fn .kn{padding:clamp(26px,2vw,46px) 0 clamp(26px,2vw,46px)!important}.fn .fx1{padding-bottom:clamp(26px,2.200vw,52px)!important}
+.fn .bt,.q8>.c .bt,.gh~.bt,.v8 .bt,.n1 .bt,.z8 .bt,.d5 .bt,.p-za .bt,.p-sf .bt{font-size:clamp(16px,.860vw,21px)}
+.p-nq .bt{background:var(--ink);color:#fff;font-size:clamp(16px,1.050vw,21px)}.p-nq.p-nb .bt{background:var(--y);color:var(--ink)}.p-nq .bt:hover{background:#fff;color:var(--ink)}
+.p-nk h3,.p-am span,.n1 h3{text-wrap:balance}
+@media(max-width:760px){.p-ar .p-t4 td{padding-right:0!important}.p-za .bt{font-size:14px!important;padding-inline:8px!important;letter-spacing:-.01em}.p-za.p-zn{padding-inline:10px}.p-3 .cd h3,.q8 .cd h3{hyphens:manual;overflow-wrap:break-word;text-wrap:balance}}
+@media(max-width:380px){.p-za .bt{white-space:normal!important;text-align:center;line-height:1.200}}.cd.p-y .bt{font-size:clamp(16px,1vw,21px)}
