@@ -29,3 +29,7 @@
 
 /* «Другое оборудование» */
 .p-hd{display:flex;align-items:center;justify-content:space-between;gap:14px 24px;flex-wrap:wrap}.p-s a.p-all{padding:.720em 1.400em;border-radius:99px;background:#eaf3fd;color:var(--d);font-weight:700;font-size:clamp(16px,1.060vw,21px);text-decoration:none;transition:background .2s,color .2s}.p-s a.p-all:hover{background:var(--b);color:#fff}
+/* ракурсы */
+.p-r2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.300vw,28px);margin-top:clamp(20px,2vw,44px)}.p-r2>div{display:grid;place-items:center;padding:clamp(16px,2.200vw,48px);border-radius:16px;background:#eaf3fd}.p-r2 img{width:100%;height:clamp(200px,26vw,560px);object-fit:contain}@media(max-width:760px){.p-r2{grid-template-columns:1fr}.p-r2 img{height:56vw}}
+.p-nw{white-space:nowrap}
+@media(min-width:1001px) and (max-width:1100px){.pgx .hd nav{font-size:14px}}
