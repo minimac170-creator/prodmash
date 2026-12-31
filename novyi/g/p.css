@@ -66,3 +66,4 @@
 .p-mw .p-t,.p-mr p.p-no,.p-mw .p-no{font-size:clamp(15px,.980vw,19px)!important}.p-bk summary{list-style:none}.p-bk summary::-webkit-details-marker{display:none}
 @media(min-width:761px){.p-bk summary{pointer-events:none}}
 @media(max-width:760px){.p-g3{gap:0;margin-top:20px;padding-top:0}.p-bk{border-bottom:1px solid #dbe6f2}.p-bk summary{position:relative;padding:14px 30px 14px 0;cursor:pointer}.p-bk summary:after{content:"+";position:absolute;right:2px;top:50%;transform:translateY(-50%);color:var(--b);font-size:26px;line-height:1}.p-bk[open] summary:after{content:"–"}.p-bk[open]{padding-bottom:16px}.p-bk[open] ul,.p-bk[open] .p-t{margin-top:0}.p-qa summary{padding:14px 30px 14px 0}}
+@media(min-width:1800px){.p-mw .p-m{grid-template-columns:.880fr 1fr}.p-bf .p-ph img{height:600px}}
