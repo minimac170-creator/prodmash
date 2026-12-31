@@ -213,3 +213,4 @@
 .w-4 h1{margin-bottom:clamp(12px,1.100vw,26px)!important}.w-q{align-items:stretch}.w-q .w-a:first-child{margin-top:0}.w-z{position:relative;min-height:0}.w-z .w-map{position:absolute;inset:0;width:100%;height:100%}.w-zg[data-k=ua]{transform:translate(500px,var(--cy)) scale(var(--zm,1.720)) translate(calc(-1*var(--kx)),calc(-1*var(--ky)))}.w-zg[data-k=eu]{transform:translate(500px,var(--cy)) scale(var(--zm,1.720)) translate(calc(-1*var(--px)),calc(-1*var(--py)))}.w-d{margin:.800em 0 0;font-size:clamp(16px,1vw,20px)}.w-d a{color:var(--b)}#zapros{scroll-margin-top:clamp(200px,40vh,500px)}
 @media(max-width:860px){.w-z{height:60vw}.w-z .w-map{height:100%}#zapros{scroll-margin-top:20px}}
 @media(max-width:1300px){.w-zg{--zm:1.260}.w-z .w-te,.w-z .w-tu{font-size:23px}.w-z .w-cy{font-size:19px}}@media(max-width:860px){.w-zg{--zm:1.300}.w-z .w-te,.w-z .w-tu{font-size:26px}.w-z .w-cy{font-size:22px}}
+@media(min-width:861px) and (max-width:1000px){.w-zg{--zm:1.100}}
