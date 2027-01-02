@@ -163,4 +163,4 @@ section{isolation:isolate}.gh{position:relative;isolation:isolate;z-index:-1}.gh
 .fn .kn{gap:20px;grid-template-columns:1.250fr 1fr 1fr auto}.fn .kn b{font-size:18px;white-space:nowrap}}
 @media(min-width:1700px) and (max-width:2100px){.d5 .cr:not(.zl)>b,.bp5 b{font-size:18px}}
 
-.hd nav .yaz{white-space:nowrap}@media(min-width:1001px){.hd nav .yaz{opacity:.92}}
+.hd nav .yaz{white-space:nowrap}@media(min-width:1001px){.hd nav .yaz{opacity:.92}.hd nav .yaz+.yaz{margin-left:-.6em}}.p-god th{width:7.5em!important;font-weight:700!important;color:#014c93!important;white-space:nowrap}.p-god td{font-weight:400!important}
