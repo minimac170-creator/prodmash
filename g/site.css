@@ -162,3 +162,5 @@ section{isolation:isolate}.gh{position:relative;isolation:isolate;z-index:-1}.gh
 @media(min-width:1001px) and (max-width:1250px){.d5 .ac{flex-wrap:wrap;height:auto!important}.d5 .cr:not(.zl){--tt:112px;--nf:15px;flex:1 1 0;width:auto;height:330px}.cr>img,.bp5 img{top:34%!important;height:52%!important}.d5 .cr:not(.zl)>em,.bp5 em{font-size:14px}.d5 .cr.zl{width:100%;flex:none;border-radius:16px;margin-top:0}.d5 .cr.zl:before,.d5 .cr.zl:after{display:none}.d5 .sv5{position:static;width:100%;gap:24px}.d5 .sv5 ul{gap:24px 40px}
 .fn .kn{gap:20px;grid-template-columns:1.250fr 1fr 1fr auto}.fn .kn b{font-size:18px;white-space:nowrap}}
 @media(min-width:1700px) and (max-width:2100px){.d5 .cr:not(.zl)>b,.bp5 b{font-size:18px}}
+
+.hd nav .yaz{white-space:nowrap}@media(min-width:1001px){.hd nav .yaz{opacity:.92}}
